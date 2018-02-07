@@ -1,4 +1,4 @@
-!purescript-bonsai Wiki
+# purescript-bonsai Wiki
 
 * [[DocumentationAndExamples]]
 * [[GettingReadyForV1]]
