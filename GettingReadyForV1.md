@@ -1,6 +1,6 @@
 ### purescript-bonsai
 
-* Finish the issues in the (v0.7 milestone)[https://github.com/grmble/purescript-bonsai/milestone/4]
+* Finish the issues in the [v0.7 milestone](https://github.com/grmble/purescript-bonsai/milestone/4)
 
 ### Demo programs
 
@@ -16,7 +16,7 @@
 
 ### Project Split
 
-* (The Great Package Split of 2018)[https://github.com/grmble/purescript-bonsai/issues/34]
+* [The Great Package Split of 2018](https://github.com/grmble/purescript-bonsai/issues/34)
 
 The projects should reference each other by github bower links, no publishing at this point.
 
