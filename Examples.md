@@ -23,5 +23,6 @@ Shows
 
 * Handling of various HTML and HTML5 input elements
 * Routing events into sub-components
+* Tasks doing HTTP Requests
 
 Source code is at https://github.com/grmble/purescript-bonsai-forms-demo/
