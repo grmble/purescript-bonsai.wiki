@@ -2,10 +2,6 @@
 
 * Finish the issues in the [v0.7 milestone](https://github.com/grmble/purescript-bonsai/milestone/4)
 
-### Demo programs
-
-* Should mention that they won't compile for v0.6
-* Polish forms-demo some more, so it can be used in the project page
 
 ### Project Page
 
@@ -13,18 +9,6 @@
 * Feature Forms Demo
 * Link to Docs, but mention V1.0 Beta
 * Bonsai Logo?
-
-### Project Split
-
-* [The Great Package Split of 2018](https://github.com/grmble/purescript-bonsai/issues/34)
-
-The projects should reference each other by github bower links, no publishing at this point.
-
-READMEs should mention v1.0-beta, no pursuit links
-
-Maybe `purescript-bonsai-events` for event handlers?  Would allow `purescript-bonsai-html` without dependency on `purescript-bonsai`.
-
-Maybe `purescript-bonsai-storage` for Storage API?
 
 ### Use, Test, Document
 
